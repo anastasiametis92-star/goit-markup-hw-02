@@ -7,6 +7,11 @@ font-weight: 500;
  color: #2e2f42;  
 }
 
-.main-nav-link a:active {
+.main-nav-link:hover,
+.main-nav-link:focus {
+color: #404bbf;
+}
+
+.main-nav-link:active {
 color: #404bbf;
 }
