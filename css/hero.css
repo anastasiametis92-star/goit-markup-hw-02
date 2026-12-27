@@ -1,0 +1,15 @@
+.hero {
+background: #2e2f42;
+}
+
+.hero-title {
+font-weight: 700;
+font-size: 56px;
+line-height: 1.07143;
+text-align: center;
+color: #fff;
+padding: 0 15px;
+width: 1158px;
+height: 224px;
+max-width: 1158px;
+}

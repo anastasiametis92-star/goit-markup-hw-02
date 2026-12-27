@@ -1,0 +1,26 @@
+.team {
+ background: #f4f4fd;
+}
+
+.team-title {
+
+}
+
+.team-list {
+}
+.team-item {
+}
+.team-ill {
+}
+.team-subtitle {
+  
+font-weight: 500;
+font-size: 20px;
+line-height: 1.2;
+text-align: center;
+color: #2e2f42;
+}
+.team-desc {
+color: #434455;
+text-align: center;
+}
