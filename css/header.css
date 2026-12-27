@@ -1,14 +1,14 @@
-.header {
-}
-.main-nav {
-}
-.main-nav-list {
-}
+
 .main-nav-link {
 font-weight: 500;
 }
 
 .main-nav-link {
-    color:#404bbf ; 
-    
+ color: #2e2f42;  
 }
+
+.main-nav-link:hover,
+.main-nav-link:focus {
+background: #404bbf;   
+}
+

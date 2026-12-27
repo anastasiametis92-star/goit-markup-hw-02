@@ -22,6 +22,20 @@ address {
     font-style: normal;
 }
 
+.contacts-link {
+    color: #434455;
+}
+
+.contacts-link:hover,
+.contacts-link:focus {
+color: #404bbf;
+}
+
+.contacts-link:active {
+ text-decoration: underline;   
+color: #404bbf;
+}
+
 .section-title {
 font-weight: 700;
 font-size: 36px;
@@ -40,7 +54,7 @@ text-transform: uppercase;
 }
 
 .accent {
-    color: #4d5ae5;
+color: #4d5ae5;
 }
 
 .btn-filled {
