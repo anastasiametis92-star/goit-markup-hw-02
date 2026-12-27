@@ -29,6 +29,7 @@ address {
 font-weight: 700;
 font-size: 36px;
 line-height: 1.11;
+letter-spacing: 0.02em;
 text-align: center; 
 }
 
@@ -57,4 +58,8 @@ background: #404bbf;
 .btn-filled:hover,
 .btn-filled:focus { 
  background: #404bbf;
+}
+
+.btn-filled {
+    cursor: pointer;
 }
